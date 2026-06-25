@@ -65,7 +65,26 @@ The report contains a main overview page with drill-through capability into indi
 
 ## Screenshots
 
-> Add screenshots of the dashboard here
+## Screenshots
+
+### Dashboard Overview
+![Overview](screenshots/dashboard_overview_1.png)
+![Overview](screenshots/dashboard_overview_2.png)
+
+### Signal Strength Over Time
+![Signal Over Time](screenshots/signal_strength_over_time.png)
+
+### Latency by Network Type
+![Latency Treemap](screenshots/latency_by_network_type.png)
+
+### Latency Heatmap
+![Heatmap](screenshots/latency_heatmap.png)
+
+### Signal Strength by Locality
+![Signal by Locality](screenshots/signal_strength_by_locality.png)
+
+### Decomposition Tree
+![Decomposition Tree](screenshots/decomposition_tree.png)
 
 ---
 
